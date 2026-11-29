@@ -66,10 +66,10 @@ gson = "2.14.0"
 
 # --- Optional soft dependencies (compile-time only) --------------------------
 lamp = "4.0.0-rc.14"
-packetevents = "2.13.0"
-worldguard = "7.0.18"
-lands = "7.23.1"
-residence = "6.0.0.1"
+packetevents = "2.14.0"
+worldguard = "7.0.21"
+lands = "7.25.4"
+residence = "6.0.2.3"
 griefprevention = "18.0.0"
 
 # --- Test --------------------------------------------------------------------
